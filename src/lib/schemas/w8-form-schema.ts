@@ -130,7 +130,7 @@ export const W8FormSchema = z.object({
 
   // Treaty Claim Part III: Strictly false for Brazil active services
   claimTreaty: z.literal(false, {
-    errorMap: () => ({ message: "treatyNotAvailable" }),
+    error: "treatyNotAvailable",
   }).default(false),
 
   // Output preference

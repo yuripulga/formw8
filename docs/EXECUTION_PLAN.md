@@ -415,5 +415,6 @@
   - Criação de novos guias SEO detalhados em [`src/content/platforms/pt-BR.ts`](src/content/platforms/pt-BR.ts) e [`src/content/platforms/en-US.ts`](src/content/platforms/en-US.ts) para `/plataformas/micro1` e `/plataformas/mercor`, além da ativação do card de parceiro oficial para `/plataformas/toptal`.
   - Configuração de links de indicação em [`src/config/affiliates.ts`](src/config/affiliates.ts), `.env.example` e `.env.local`.
   - Configuração de redirecionamentos 301 no [`firebase.json`](firebase.json) (`/micro1`, `/mercor`, `/en/micro1`, `/en/mercor`) e expansão do build para 54 páginas estáticas.
+- [x] **Atualização de Dependências (Dependabot):** `next` 15.5.29 (correções de segurança), `react`/`react-dom` 19.3.1 e demais pacotes do grupo (PR #26); migração para `zod` 4.6.6 (`errorMap` → `error` em `claimTreaty`, [`src/lib/schemas/w8-form-schema.ts`](src/lib/schemas/w8-form-schema.ts)), com 73 testes, typecheck, lint e build verdes.
 - [ ] **Futuro (outros países):** "pacotes por país" (número fiscal, endereço, benefícios de tratado, guias), com revisão contábil local. Fora do escopo atual.
 
