@@ -43,7 +43,7 @@
 
 * **Framework:** Next.js 15.5.x (App Router, React 19, TypeScript estrito)
 * **Estilização & Design System:** Tailwind CSS v3.4 com biblioteca de primitivos de UI em `src/components/ui/` (`Button`, `Input`, `Card`, `Badge`, `Container`, `ProgressBar`, `OptionCard`). Sem classes divisórias arbitrárias (`border-t`, `border-b`).
-* **Validação de Schemas:** Zod (`src/lib/schemas/w8-form-schema.ts`) com schemas por etapa (`Step1Schema`, `Step2Schema`, `Step3SchemaPF`, `Step3SchemaPJ`, `W8FormSchema`).
+* **Validação de Schemas:** Zod 4 (`src/lib/schemas/w8-form-schema.ts`) com schemas por etapa (`Step1Schema`, `Step2Schema`, `Step3SchemaPF`, `Step3SchemaPJ`, `W8FormSchema`).
 * **State Machine do Wizard:** React Context (`src/context/wizard-context.tsx`) gerenciando navegação, dados acumulados, sanitização em tempo real e limpeza de memória.
 * **Processamento e Preview de PDF:** Client-side filling via `pdf-lib` carregado dinamicamente (`src/lib/pdf-engine.ts` e `src/components/PDFPreviewViewer.tsx`) usando templates oficiais versionados da IRS (`/forms/fw8ben-rev10-2021.pdf` e `/forms/fw8bene-rev10-2021.pdf`).
 * **Sanitizador Regex & Transliteração:** Módulo `src/lib/sanitizer.ts` com suíte de testes unitários automatizados (`src/lib/sanitizer.test.ts`).
